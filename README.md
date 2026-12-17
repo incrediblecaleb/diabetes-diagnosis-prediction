@@ -23,7 +23,7 @@ The goal was not just accuracy, but **recall** — we don't want to miss a diabe
 - **Physical Activity:** Diabetic = 2.9 hrs/week vs Non-Diabetic = 3.7 hrs/week
 
 ## Models Tested
-![Cross-Validated Recall by Model](cv_recall_boxplot.png)
+![Cross-Validated Recall by Model](1_cv_recall_boxplot.png)
 
 I tested 4 models with 6-fold Stratified Cross-Validation (scoring = recall) before choosing the final one.
 
