@@ -59,11 +59,7 @@ diabetes-diagnosis-prediction/
 ├── app.py
 ├── train.py
 ├── requirements.txt
-├── data/
-│   └── health_classification_diabetes.csv
-├── notebooks/
-│   └── diabetes_eda.ipynb
-└── Diabetes_Report_1.docx
+
 
 ## Run with Docker (Easiest)
 
