@@ -14,5 +14,5 @@ COPY . .
 # documenting the port to use
 EXPOSE 8000
 
-# command that runs whe container starts
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8001"]
+# command that runs when container starts
+CMD ["sh", "-c", "uvicorn app:app --host 0.0.0.0 --port $PORT"]
