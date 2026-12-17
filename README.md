@@ -1,5 +1,3 @@
-# diabetes-diagnosis-prediction
-Predict diabetes diagnosis using Decision Tree, FastAPI and Docker
 # Diabetes Diagnosis Prediction
 
 Predict diabetes diagnosis from patient health data using a Decision Tree model, deployed with FastAPI and Docker.
