@@ -22,7 +22,23 @@ The goal was not just accuracy, but **recall** — we don't want to miss a diabe
 - **BMI:** Diabetic = 32.7 avg (obese range) vs Non-Diabetic = 26.6 avg
 - **Physical Activity:** Diabetic = 2.9 hrs/week vs Non-Diabetic = 3.7 hrs/week
 
-## Model Results
+## Models Tested
+![Cross-Validated Recall by Model](cv_recall_boxplot.png)
+
+I tested 4 models with 6-fold Stratified Cross-Validation (scoring = recall) before choosing the final one.
+
+Baseline test results:
+
+| Model | Accuracy | Precision | Recall | F1-Score |
+| :--- | :--- | :--- | :--- | :--- |
+| Logistic Regression | 0.96 | 0.83 | 0.416 | 0.55 |
+| Decision Tree (baseline) | 0.93 | 0.37 | 0.416 | 0.39 |
+| Random Forest | 0.96 | 0.90 | 0.375 | 0.53 |
+| KNN | 0.95 | 0.75 | 0.125 | 0.21 |
+
+Decision Tree was chosen and then tuned with GridSearchCV because it had the best potential for recall after tuning.
+
+## Final Model Results
 
 Model: `DecisionTreeClassifier` with GridSearchCV tuning (6 folds, 90 candidates, 540 fits)
 
